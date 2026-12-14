@@ -1,4 +1,4 @@
-FROM nginx:1.31.10
+FROM nginx:1.31.11
 
 # Copy over site specific configuration
 COPY /nginx/default.conf /etc/nginx/conf.d/default.conf
